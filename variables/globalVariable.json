@@ -1,0 +1,98 @@
+{
+  "id": "44fbfd20-8419-49e9-bde6-d5dce6bb02c5",
+  "name": "Global Environment",
+  "description": "Global desc",
+  "values": [
+    {
+      "isChecked": true,
+      "key": "urltest",
+      "value": "https://signup.cmh.platform-test.evinternal.net",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "urlstage",
+      "value": "https://signup.cmh.platform-stage.evinternal.net",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "urldev",
+      "value": "https://signup.cmh.platform-dev.evinternal.net",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "urlprodentitlemnt_test",
+      "value": "https://api.cmh.platform-test.evinternal.net/product-entitlement-settings",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "apibaseUrl_test",
+      "value": "https://api.cmh.platform-test.evinternal.net",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "url_authservice_test",
+      "value": "https://api.cmh.platform-test.evinternal.com/auth-service",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "urlprodentitlemnt_stage",
+      "value": "https://api.cmh.platform-stage.evinternal.net/product-entitlement-settings",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "apibaseUrl_stage",
+      "value": "https://api.cmh.platform-stage.evinternal.net",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "url_authservice_stage",
+      "value": "https://api.cmh.platform-stage.evinternal.com/auth-service",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "okta_test",
+      "value": "https://signin-platform-test.eagleview.com/api",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "apibaseUrl_prod",
+      "value": "https://api.cmh.platform-prod.evinternal.com",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "url_authservice_prod",
+      "value": "https://api.eagleview.com/auth-service",
+      "type": "text",
+      "scope": "GLOBAL"
+    },
+    {
+      "isChecked": true,
+      "key": "baseUrl_prod",
+      "value": "https://api.eagleview.com",
+      "type": "text",
+      "scope": "GLOBAL"
+    }
+  ]
+}

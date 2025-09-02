@@ -1,0 +1,45 @@
+id: cf611c5f-8773-417a-9f3c-0345e0b31840
+method: GET
+url: '{{apibaseUrl_prod}}/guest-user-service/health'
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+headers:
+- isChecked: true
+  key: Authorization
+  value: ''
+  type: text
+- isChecked: true
+  key: Content-Type
+  value: application/json
+  type: text
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJabDM4Y3NLUFdMaFJKNGRzb09yZUdBQXRGZ2VWcGc2a1BRYXhRRXQ2RS1JIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkhYc25fTVJwSzBHaUFLdXJVck5yYmNVSWVaNzBRc0ZHTUl5aksyeFJOd0Eub2FyNHFhNnQwZ2oxVElDOEQycDciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy5va3RhLmNvbS9vYXV0aDIvZGVmYXVsdCIsImF1ZCI6ImFwaTovL2RlZmF1bHQiLCJpYXQiOjE3NTYzODI0ODEsImV4cCI6MTc1NjM4NjA4MSwiY2lkIjoiMG9hNWJnMWN2eTVtZU9YNHc0eDYiLCJ1aWQiOiIwMHVla2YwYmUxaTBQWFFlUzJwNyIsInNjcCI6WyJvZmZsaW5lX2FjY2VzcyIsIm9wZW5pZCJdLCJhdXRoX3RpbWUiOjE3NTYzNzU2MTIsIm9yZ2FuaXphdGlvbklkIjoiNjE2ODEwODciLCJzdWIiOiJvaXNoeS5oYWxkZXJAZWFnbGV2aWV3LmNvbSIsIm1hbmFnZV9hbGxfYWNjb3VudHMiOmZhbHNlLCJ1c2VySWQiOiJvaXNoeS5oYWxkZXJAZWFnbGV2aWV3LmNvbSJ9.cUhnmtXmlqDsjG3AgVrg2N3mxn41G_9Q4rtiORubxdDC4ZaDWspGt3PIAMTsYcEjFgwAfsbopxiN3DTjhVS4vKh4fv0s5AXyf-EgEvlwo1BYQQIgZ3LMum2CKLiMO4r5DET-UeK_LJo5OGzW26bt16hnBDw6uhZWXHklxKLGkoQP-jeEeslvtY712QsTZNcwugYRCpQ_84gRP-HsQY_hgyQeuLIYayM6YJFSrZEL7R3Mf9r7OhB4WlXOMBpAJ6Rk1wCZnhLbi8BYSZeWRRZSKD0SPpT0dEt4tjap0dzc1fIuSS8NS01BZixWCNV_ueRObbS9Eqpr-kNytoOB8l0Ifg
+    type: string
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.guestUserService
+  operator: isEqualTo
+  value: UP
+  type: text
+- isChecked: true
+  assertVar: response.body.guestUserServicePostgreSQLConnection
+  operator: isEqualTo
+  value: UP
+  type: text
+- isChecked: true
+  assertVar: response.body.guestUserServicePostgreSQLReaderConnection
+  operator: isEqualTo
+  value: UP
+  type: text

@@ -1,0 +1,126 @@
+swagger: "2.0"
+info:
+  description: "Guest User Service - A microservice for managing guest user functionality"
+  title: "Guest User Service API"
+  termsOfService: "http://swagger.io/terms/"
+  contact:
+    name: "API Support"
+    url: "http://www.eagleview.com/support"
+    email: "support@eagleview.com"
+  license:
+    name: "Apache 2.0"
+    url: "http://www.apache.org/licenses/LICENSE-2.0.html"
+  version: "1.0"
+host: "localhost:8080"
+basePath: "/api"
+paths:
+  /health:
+    get:
+      description: "Comprehensive health check including database connectivity"
+      consumes:
+        - "application/json"
+      produces:
+        - "application/json"
+      tags:
+        - "System"
+      summary: "Service Health Check"
+      responses:
+        "200":
+          description: "Service is healthy"
+          schema:
+            $ref: "#/definitions/model.Health"
+        "500":
+          description: "Service has health issues"
+          schema:
+            $ref: "#/definitions/model.Health"
+  /v1/guests/{guestLinkId}/token:
+    post:
+      description: "Generates a guest token for a valid guest link"
+      consumes:
+        - "application/json"
+      produces:
+        - "application/json"
+      tags:
+        - "Guest"
+      summary: "Generate guest token"
+      parameters:
+        - type: "string"
+          description: "Guest Link ID"
+          name: "guestLinkId"
+          in: "path"
+          required: true
+      responses:
+        "200":
+          description: "Successfully generated guest token"
+          schema:
+            type: "object"
+            additionalProperties: true
+        "400":
+          description: "Invalid request"
+          schema:
+            type: "object"
+            additionalProperties: true
+        "404":
+          description: "Guest link not found"
+          schema:
+            type: "object"
+            additionalProperties: true
+        "410":
+          description: "Guest link expired"
+          schema:
+            type: "object"
+            additionalProperties: true
+        "500":
+          description: "Internal server error"
+          schema:
+            type: "object"
+            additionalProperties: true
+  /v1/ping:
+    get:
+      description: "Simple ping endpoint to check if the service is responsive"
+      consumes:
+        - "application/json"
+      produces:
+        - "application/json"
+      tags:
+        - "System"
+      summary: "Ping Service"
+      responses:
+        "200":
+          description: "Service is responsive"
+          schema:
+            type: "object"
+            additionalProperties: true
+  /v1/version:
+    get:
+      description: "Returns the current version of the Guest User Service API"
+      consumes:
+        - "application/json"
+      produces:
+        - "application/json"
+      tags:
+        - "System"
+      summary: "Get API Version"
+      responses:
+        "200":
+          description: "Returns version information"
+          schema:
+            type: "object"
+            additionalProperties: true
+definitions:
+  model.Health:
+    type: "object"
+    properties:
+      guest_user_service:
+        type: "string"
+      guest_user_service_postgresql_connection:
+        type: "string"
+      guest_user_service_postgresql_reader_connection:
+        type: "string"
+securityDefinitions:
+  ApiKeyAuth:
+    type: "apiKey"
+    name: "Authorization"
+    in: "header"
+  BasicAuth:
+    type: "basic"

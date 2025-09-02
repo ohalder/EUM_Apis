@@ -1,0 +1,12 @@
+id: 200806a3-951f-40a1-b7a8-8bac03be3bd4
+method: POST
+url: '{{apibaseUrl_stage}}/guest-user-service/v1/guest/token/289dfc3c-336e-42e4-81e3-0ecaf0b7669f'
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+auth:
+  authType: none

@@ -1,0 +1,23 @@
+id: c69ae261-5b6c-4521-96ac-994443ffcb0f
+method: GET
+url: '{{urlprodentitlemnt_stage}}/v1/product-skus/GUA/settings?organizationId=56535'
+urlContent:
+  query:
+  - isChecked: true
+    key: organizationId
+    value: '56535'
+    type: text
+
+
+bodyType: noBody
+
+
+headers: []
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJpWWZwaEp3SmNLa0RlRUVJWHpKbE1NLXNZOVNBZW56SEd5ZmwydVJMb1RnIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULnFtTEpxRW5sZEswZE9xTHVkU2lPT21GckQ5Z2h1eWpBanJySlFwbC1kZjAub2FyM2g1MTBpNXVuZXp2OHgwaDciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy5va3RhcHJldmlldy5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzU1NzgxMzAxLCJleHAiOjE3NTU3ODQ5MDEsImNpZCI6IjBvYXFqd2t0amxwT3ZnbVkyMGg3IiwidWlkIjoiMDB1MTNubDBpMzRpOGdCdUEwaDgiLCJzY3AiOlsib2ZmbGluZV9hY2Nlc3MiLCJvcGVuaWQiXSwiYXV0aF90aW1lIjoxNzU1Nzc3Nzg1LCJvcmdhbml6YXRpb25JZCI6IjU2NTM1Iiwic3ViIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20iLCJtYW5hZ2VfYWxsX2FjY291bnRzIjpmYWxzZSwidXNlcklkIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20ifQ.bwpijLHW5TZeCEpnvtDmJsnUWgAB8jIDh1LHcxpEF5P546YrbI2Pr96grDsZBM9i42l_GN0pOTV2I8xHgJBy5drvR-HKvTZhPS90wO_ZPzjEA6RxNCxir8GIRdqSzDF9DBhMQ7s9fYLB9PIHvtctoSwi0uyeXKN7UHG5ArxqRz-1yesT1B3g_GQs1y_FzoSqp4QON_dDeXANNDtX8IXHO1vjLxt5qAv_oy1zlJuAqpLeuDSpllGsEm4jLbCwtKMwjWFz0b6Xi9rXrMOAKKdltzTdSDJaicIVPUu0Imf8VDP0j4WW0QlyVmT_FVPplmZPG375PLy1R9zUZ6qnYC9joA
+    type: string

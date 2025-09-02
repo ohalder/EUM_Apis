@@ -1,0 +1,55 @@
+id: 252f49d7-6f1a-4d7e-a91f-ad40424b4b36
+method: POST
+url: '{{apibaseUrl_test}}/guest-user-service/v1/guest/link'
+urlContent:
+  query: []
+
+
+bodyType: json
+body:
+  json: |-
+
+    {
+      "appCode": "accounts",
+      "resourceType": "Property-Workflow",
+      "resourceId": "45002483",
+      "resourcePath": "https://apps.eagleview.com/property/45002483",
+      "resourceLegacyOrgId": "532517",
+      "roleIds": [5023],
+      "expiryInDays": 14,
+      "shareType": ""
+    }
+     
+
+
+headers:
+- isChecked: true
+  key: Content-Type
+  value: application/json
+  type: text
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJhVmhOWmUxT0x0cHZpMDZVcWhkaDU3UVU5ak5aMDM1LWVJRWY4U3gtNllzIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULmhCUkhDbHhxWUxjZjhLWEgxTlFKNHYzSHJ3RFpTUGJQWmlmRUxKXzdVbjQiLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy1wbGF0Zm9ybS10ZXN0Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvZGVmYXVsdCIsImF1ZCI6IkVhZ2xlVmlld1BsYXRmb3JtVGVzdCIsImlhdCI6MTc1Njc5MjYwMCwiZXhwIjoxNzU2ODc5MDAwLCJjaWQiOiIwb2FwOTFmeW5tNWpWeVRlYjFkNyIsInNjcCI6WyJkZWZhdWx0Il0sIm9yZ2FuaXphdGlvbklkIjoiNTY1MzUiLCJldW1Vc2VyTmFtZSI6IjRhY2IxYTRmLTZkNDQtNDJhNC1iZGM5LTQ0MjQ0NmVhYTBkYSIsInN1YiI6IjBvYXA5MWZ5bm01alZ5VGViMWQ3IiwiZXVtVXNlcklkIjoiNGFjYjFhNGYtNmQ0NC00MmE0LWJkYzktNDQyNDQ2ZWFhMGRhIiwiYXBwQ29kZSI6Imd1cyIsInVzZXJJZCI6IjRhY2IxYTRmLTZkNDQtNDJhNC1iZGM5LTQ0MjQ0NmVhYTBkYSJ9.khX5GJKNqPeK56W3to6k6Oa5o-ifsJG_Hfy-rFsG2jtcKruIpAwLZVKddMi56KA6nlpUbl6_gvDeFl8R_PPPqOzSvpGD8-rALSX_XPrygDQeMLbif3ahYY7KHZSOpGP0akdlWS9KPeB2coUMU5kNT-IoAVwRwULuYnHCjoLMEIxMlGVefx4JgwX7AjnqBpqHUQC77pXUPon2FpRRGmsjskrGV_clmF8pBFEhd7tan5uqXFeMsvujMDPqaDvbHF8EA9WKzisayGJ6DY4rRz2riheEu-WNZ3q1Qp6G_9IJvSvxc3yLXPa0gANfPeopKIenOs8OjRZ3F7VRrYIkRgTUeg
+    type: string
+
+
+variables:
+  preRequest: ''
+  postResponse:
+  - isChecked: true
+    key: guestLinkURL
+    value: response.body.guestLinkURL
+    type: text
+    scope: Collection
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.authType
+  operator: isEqualTo
+  value: AUTHENTICATED
+  type: text

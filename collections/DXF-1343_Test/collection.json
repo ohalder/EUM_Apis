@@ -1,0 +1,53 @@
+{
+	"id": "4ca907bd-b26a-4ea1-9997-93f57091a917",
+	"version": "1.0.0",
+	"description": "Resource Sharing with Guest Users",
+
+
+	"collectionVariables": [
+		{
+			"isChecked": true,
+			"key": "guestLinkURL",
+			"value": "https://accounts.cmh.platform-test.evinternal.net/guest/d9daa429-fd30-4527-babc-0cf6ff924ce5",
+			"type": "text",
+			"scope": "COLLECTION"
+		}
+	],
+
+
+	"docs": [
+		"## 📝 README  ",
+		"",
+		"This is a default **README** file. Please edit this file to include relevant details about your collection.  ",
+		"",
+		"### 📌 Instructions  ",
+		"",
+		"- Add **collection details**, **API documentation**, and **usage guidelines**.  ",
+		"- Toggle **edit mode** to modify this file.  ",
+		"- Use **Markdown syntax** for formatting (e.g., headings, lists, tables, and code blocks).  ",
+		"",
+		"### 📂 Collection Overview  ",
+		"",
+		"- **Name:** _Enter collection name_  ",
+		"- **Author:** _Your name or team name_  ",
+		"- **Description:** _Provide a brief description_  ",
+		"- **Version:** _Specify version if applicable_  ",
+		"- **Last Updated:** _YYYY-MM-DD_  ",
+		"",
+		"### 🚀 Getting Started  ",
+		"",
+		"1. **Setup:** _Include setup instructions (if any)._  ",
+		"2. **Usage:** _Explain how to use this collection._  ",
+		"3. **Examples:** _Provide example requests or responses._  ",
+		"",
+		"### 📖 Additional Information  ",
+		"",
+		"- **Contributors:** _List contributors or collaborators._  ",
+		"- **Support:** _Provide links for support, issues, or documentation._  ",
+		"",
+		"---",
+		"",
+		"_Happy testing & collaboration!_ 🎉",
+		""
+	]
+}

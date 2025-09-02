@@ -1,0 +1,124 @@
+id: l2m3n4o5-p6q7-8901-2345-678901lmnopq
+method: GET
+url: '{{urlprodentitlemnt_stage}}/v1/categories/ECOMM/apps/gus/ingredients/enabled'
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+headers:
+- isChecked: true
+  key: Authorization
+  value: Bearer eyJraWQiOiI2cHZ3WUpaOUxWTU5kam9jQm03ajVIUEtwSTd5eG1NclBqY2F3X2haby1vIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULUtsdlpWMm5CdHVHbmdkakZidjFVT3RwNkpvcXpkaFVHaXJIMmRPY1hXRUkub2FyMWU4c2pmdjFteEpPdmIxZDciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy1wbGF0Zm9ybS10ZXN0Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvZGVmYXVsdCIsImF1ZCI6IkVhZ2xlVmlld1BsYXRmb3JtVGVzdCIsImlhdCI6MTc1NTUwMzk2MCwiZXhwIjoxNzU1NTkwMzYwLCJjaWQiOiIwb2E4NTYyckRMellTa0l4dTFkNSIsInVpZCI6IjAwdXVsMzFsbkFLcWloOVRvMWQ2Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIl0sImF1dGhfdGltZSI6MTc1NTUwMzk1NCwib3JnYW5pemF0aW9uSWQiOiI1NjUzNSIsImV1bVVzZXJOYW1lIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20iLCJzdWIiOiJvaXNoeS5oYWxkZXJAZWFnbGV2aWV3LmNvbSIsImV1bVVzZXJJZCI6IjU1NzgzNSIsInVzZXJJZCI6Im9pc2h5LmhhbGRlckBlYWdsZXZpZXcuY29tIn0.lsD8ml9gXd4MFo1egkJ8Rk4SPBaktIlQX2oEwk6LzbfcFmCPeDvgncJGi2JTawVjvsWbL4TYeUWLo3lXLCp0bR8pwxSMFQfsfQ0LYc-Q349IvJGa_2vrSsvX6shIMIzmWzconiiXRRtKGMKslOXCOBle1DkbqzzO0q0XBfpkzBAKwVF0dFKHyy0hPqnIuaoZtZdPjc_MpPIG2yNUF9NYk8GRB_dinV9yDu9Lik58QLzikn5gaZs3t9VGTVLwD4nn6s08VCV-M9CH-9STGMhweF8xWTmF--3GxMVROjj2pRrcfuCsaEfwY4SXz_zFBxdyCuF6znrl5hJ7ziyW0PkIPw
+  type: text
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJpWWZwaEp3SmNLa0RlRUVJWHpKbE1NLXNZOVNBZW56SEd5ZmwydVJMb1RnIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULnFtTEpxRW5sZEswZE9xTHVkU2lPT21GckQ5Z2h1eWpBanJySlFwbC1kZjAub2FyM2g1MTBpNXVuZXp2OHgwaDciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy5va3RhcHJldmlldy5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzU1NzgxMzAxLCJleHAiOjE3NTU3ODQ5MDEsImNpZCI6IjBvYXFqd2t0amxwT3ZnbVkyMGg3IiwidWlkIjoiMDB1MTNubDBpMzRpOGdCdUEwaDgiLCJzY3AiOlsib2ZmbGluZV9hY2Nlc3MiLCJvcGVuaWQiXSwiYXV0aF90aW1lIjoxNzU1Nzc3Nzg1LCJvcmdhbml6YXRpb25JZCI6IjU2NTM1Iiwic3ViIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20iLCJtYW5hZ2VfYWxsX2FjY291bnRzIjpmYWxzZSwidXNlcklkIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20ifQ.bwpijLHW5TZeCEpnvtDmJsnUWgAB8jIDh1LHcxpEF5P546YrbI2Pr96grDsZBM9i42l_GN0pOTV2I8xHgJBy5drvR-HKvTZhPS90wO_ZPzjEA6RxNCxir8GIRdqSzDF9DBhMQ7s9fYLB9PIHvtctoSwi0uyeXKN7UHG5ArxqRz-1yesT1B3g_GQs1y_FzoSqp4QON_dDeXANNDtX8IXHO1vjLxt5qAv_oy1zlJuAqpLeuDSpllGsEm4jLbCwtKMwjWFz0b6Xi9rXrMOAKKdltzTdSDJaicIVPUu0Imf8VDP0j4WW0QlyVmT_FVPplmZPG375PLy1R9zUZ6qnYC9joA
+    type: string
+
+
+variables:
+  preRequest: ''
+  postResponse:
+  - isChecked: true
+    key: ''
+    value: ''
+    type: text
+    scope: Env
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.0.name
+  operator: isEqualTo
+  value: MANAGE_SELF_GUEST_LINK
+  type: text
+- isChecked: true
+  assertVar: response.body.1.name
+  operator: isEqualTo
+  value: VIEW_SELF_GUEST_LINK
+  type: text
+- isChecked: true
+  assertVar: response.body.2.name
+  operator: isEqualTo
+  value: MANAGE_ALL_GUEST_LINK
+  type: text
+- isChecked: true
+  assertVar: response.body.3.name
+  operator: isEqualTo
+  value: VIEW_ALL_GUEST_LINK
+  type: text
+
+
+examples:
+- id: m3n4o5p6-q7r8-9012-3456-789012mnopqr
+  name: 'ingredientDetails: Example1'
+  originalRequest:
+    method: GET
+    url: '{{urlprodentitlemnt_stage}}/v1/categories/ECOMM/apps/gus/ingredients/enabled'
+    urlContent:
+      query: []
+    headers:
+    - isChecked: true
+      key: Authorization
+      value: Bearer eyJraWQiOiI2cHZ3WUpaOUxWTU5kam9jQm03ajVIUEtwSTd5eG1NclBqY2F3X2haby1vIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULUtsdlpWMm5CdHVHbmdkakZidjFVT3RwNkpvcXpkaFVHaXJIMmRPY1hXRUkub2FyMWU4c2pmdjFteEpPdmIxZDciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy1wbGF0Zm9ybS10ZXN0Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvZGVmYXVsdCIsImF1ZCI6IkVhZ2xlVmlld1BsYXRmb3JtVGVzdCIsImlhdCI6MTc1NTUwMzk2MCwiZXhwIjoxNzU1NTkwMzYwLCJjaWQiOiIwb2E4NTYyckRMellTa0l4dTFkNSIsInVpZCI6IjAwdXVsMzFsbkFLcWloOVRvMWQ2Iiwic2NwIjpbIm9mZmxpbmVfYWNjZXNzIiwib3BlbmlkIl0sImF1dGhfdGltZSI6MTc1NTUwMzk1NCwib3JnYW5pemF0aW9uSWQiOiI1NjUzNSIsImV1bVVzZXJOYW1lIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20iLCJzdWIiOiJvaXNoeS5oYWxkZXJAZWFnbGV2aWV3LmNvbSIsImV1bVVzZXJJZCI6IjU1NzgzNSIsInVzZXJJZCI6Im9pc2h5LmhhbGRlckBlYWdsZXZpZXcuY29tIn0.lsD8ml9gXd4MFo1egkJ8Rk4SPBaktIlQX2oEwk6LzbfcFmCPeDvgncJGi2JTawVjvsWbL4TYeUWLo3lXLCp0bR8pwxSMFQfsfQ0LYc-Q349IvJGa_2vrSsvX6shIMIzmWzconiiXRRtKGMKslOXCOBle1DkbqzzO0q0XBfpkzBAKwVF0dFKHyy0hPqnIuaoZtZdPjc_MpPIG2yNUF9NYk8GRB_dinV9yDu9Lik58QLzikn5gaZs3t9VGTVLwD4nn6s08VCV-M9CH-9STGMhweF8xWTmF--3GxMVROjj2pRrcfuCsaEfwY4SXz_zFBxdyCuF6znrl5hJ7ziyW0PkIPw
+      type: text
+    bodyType: noBody
+  response:
+    status: 200
+    statusText: OK
+    timeTaken: 998ms
+    responseSizeKB: 0.82 KB
+    headers:
+      date: Mon, 18 Aug 2025 08:18:23 GMT
+      content-type: application/json; charset=UTF-8
+      content-length: '835'
+      connection: keep-alive
+      set-cookie:
+      - AWSALBTG=sSAbz96YN6EUib4o+iwrB8JDfsvxe6Bh1pAhsNVYuitcnxx4Abr+2J8K3CLifT1Lv8ZsaL6Th06KkR5XA9yzDXU5nKfxEClPhAF6n1divaf5N2Wh7jDNu+l3c9gd/6A8gkz4etQ3tG5yktJXJhmd3DTSU2dbJuR9ICHCpTanhkjP; Expires=Mon, 25 Aug 2025 08:18:23 GMT; Path=/
+      - AWSALBTGCORS=sSAbz96YN6EUib4o+iwrB8JDfsvxe6Bh1pAhsNVYuitcnxx4Abr+2J8K3CLifT1Lv8ZsaL6Th06KkR5XA9yzDXU5nKfxEClPhAF6n1divaf5N2Wh7jDNu+l3c9gd/6A8gkz4etQ3tG5yktJXJhmd3DTSU2dbJuR9ICHCpTanhkjP; Expires=Mon, 25 Aug 2025 08:18:23 GMT; Path=/; SameSite=None; Secure
+      correlation-id: 33216da5-103b-4f94-98d6-c3f34f4b4e1a
+      vary: Origin
+      x-envoy-upstream-service-time: '12'
+      server: istio-envoy
+    body: |-
+      [
+          {
+              "name": "VIEW_ALL_GUEST_LINK",
+              "id": 6864,
+              "type": "feature",
+              "description": "To view Resource Data associated with the link by the internal admin who will have access to all Organizations.",
+              "appCode": "gus",
+              "isActive": true
+          },
+          {
+              "name": "VIEW_SELF_GUEST_LINK",
+              "id": 6862,
+              "type": "feature",
+              "description": "To view Resource Data associated with the link that was generated by the Org users.",
+              "appCode": "gus",
+              "isActive": true
+          },
+          {
+              "name": "MANAGE_SELF_GUEST_LINK",
+              "id": 6861,
+              "type": "feature",
+              "description": "To generate Guest access link for accessing the resource data by the Org users.",
+              "appCode": "gus",
+              "isActive": true
+          },
+          {
+              "name": "MANAGE_ALL_GUEST_LINK",
+              "id": 6863,
+              "type": "feature",
+              "description": "To generate Guest access link for accessing the resource data by the internal admin who will have access to all Organizations.",
+              "appCode": "gus",
+              "isActive": true
+          }
+      ]

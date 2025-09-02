@@ -1,0 +1,31 @@
+id: 3a1f6d5b-4c4a-4b19-9b4f-8a7c9f2d2e1a
+method: GET
+url: '{{urldev}}/health'
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+headers:
+- isChecked: true
+  key: Authorization
+  value: ''
+  type: text
+- isChecked: true
+  key: Content-Type
+  value: application/json
+  type: text
+
+
+auth:
+  authType: none
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.overAllHealth
+  operator: isEqualTo
+  value: UP
+  type: text

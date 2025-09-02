@@ -1,0 +1,53 @@
+id: g7h8i9j0-k1l2-3456-7890-123456ghijkl
+method: POST
+url: '{{apibaseUrl_stage}}/guest-user-service/v1/guest/link'
+urlContent:
+  query: []
+
+
+bodyType: json
+body:
+  json: |-
+    {
+      "appCode": "property",
+      "resourceType": "Property-Workflow",
+      "resourceId": "45002483",
+      "resourcePath": "https://apps.eagleview.com/property/45002483",
+      "resourceOrgId": "56535",
+      "roleIds": [],
+      "shareType": "",
+      "expiryInDays":1
+    }
+
+
+headers:
+- isChecked: true
+  key: Content-Type
+  value: application/json
+  type: text
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJpWWZwaEp3SmNLa0RlRUVJWHpKbE1NLXNZOVNBZW56SEd5ZmwydVJMb1RnIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULlg0MmVHSHFBbmxlTmxHUVRwcG5Eby1PWFF3cUtaNTdSSF9abkRYRVgyVUkiLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy5va3RhcHJldmlldy5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzU2Mzg4MTk5LCJleHAiOjE3NTYzOTE3OTksImNpZCI6IjBvYTJoNzZyaGNuYUdzdmVQMGg4Iiwic2NwIjpbImRlZmF1bHQiXSwib3JnYW5pemF0aW9uSWQiOiI1NjUzNSIsInN1YiI6IjBvYTJoNzZyaGNuYUdzdmVQMGg4IiwiYXBwQ29kZSI6Imd1cyIsInVzZXJJZCI6IjZhMDQ3MzNkLTMyZmYtNDhjZC1iYWY2LTA5NjUzMjdlODNjMSJ9.d82XetrcaC5CUP8JiiVHuIoF7EravyWkeXFGmNRSR3QWWKuaXwbKCmBKmleHP53loheBXnOB5gbwhY1zpVNMbrXkBauZCGvJclwv6NjecCefZpLp7_YlLuGnSytIdiSaykttzvJX8382qtOirEQGumTlygF3jut7TXhH8lGzEWn2c92FspGQwlHlca9UJ5_hHhysfcggfndj9T0-QAy39cB2xVdXQyr0X7QpIu11fPVxXy7WxlKzlYHt-Pr-7ftXkb2DU2FUilLG3cBMkR2T0hpFD6p4DR0rc45vgQywKfmCEtN-YnISVDPGA5MvFrP8jwE0JzHPw_BH9L2yhF8szA
+    type: string
+
+
+variables:
+  preRequest: ''
+  postResponse:
+  - isChecked: true
+    key: guestLinkURL
+    value: response.body.guestLinkURL
+    type: text
+    scope: Collection
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.authType
+  operator: isEqualTo
+  value: AUTHENTICATED
+  type: text

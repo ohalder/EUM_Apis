@@ -1,0 +1,9 @@
+{
+	"caCertificate": {
+		"isEnabled": false,
+		"caPath": ""
+	},
+
+
+	"clientCertificates": []
+}

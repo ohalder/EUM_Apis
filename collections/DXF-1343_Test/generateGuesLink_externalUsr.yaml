@@ -1,0 +1,53 @@
+id: 9a38ed5a-bfa4-4a98-a5e9-03bd3a2f053e
+method: POST
+url: '{{apibaseUrl_test}}/guest-user-service/v1/guest/link'
+urlContent:
+  query: []
+
+
+bodyType: json
+body:
+  json: |
+    {
+      "appCode": "property",
+      "resourceType": "Property-Workflow",
+      "resourceId": "45002483",
+      "resourcePath": "https://apps.eagleview.com/property/45002483",
+      "resourceLegacyOrgId": "233732",
+      "roleIds": [],
+      "expiryInDays": 14,
+      "shareType": ""
+    }
+
+
+headers:
+- isChecked: true
+  key: Content-Type
+  value: application/json
+  type: text
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJhVmhOWmUxT0x0cHZpMDZVcWhkaDU3UVU5ak5aMDM1LWVJRWY4U3gtNllzIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULmJOcnhvU2VKYmZPMjlTSXpLV0p2Um5fRjZhZmxncDhIUTFOME9tWnVZN3ciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy1wbGF0Zm9ybS10ZXN0Lm9rdGFwcmV2aWV3LmNvbS9vYXV0aDIvZGVmYXVsdCIsImF1ZCI6IkVhZ2xlVmlld1BsYXRmb3JtVGVzdCIsImlhdCI6MTc1NjE5Nzg2MiwiZXhwIjoxNzU2Mjg0MjYyLCJjaWQiOiIwb2FwOTJuZDZxSXdzejJMMjFkNyIsInNjcCI6WyJkZWZhdWx0Il0sIm9yZ2FuaXphdGlvbklkIjoiNTczMzA5ODg1IiwiZXVtVXNlck5hbWUiOiIyYTExNzYwMi1jMmJmLTRhNzktOWEwYi0xYmY3NjUxZWE2ZjYiLCJzdWIiOiIwb2FwOTJuZDZxSXdzejJMMjFkNyIsImV1bVVzZXJJZCI6IjJhMTE3NjAyLWMyYmYtNGE3OS05YTBiLTFiZjc2NTFlYTZmNiIsImFwcENvZGUiOiJndXMiLCJ1c2VySWQiOiIyYTExNzYwMi1jMmJmLTRhNzktOWEwYi0xYmY3NjUxZWE2ZjYifQ.WzEBSTdueCsT2awuzSIEVivGQ2SohCycMgY9D_Ncli3Ivl3_4TcNvBBRprER1Oly_nvvXIL_Qo3OorI0sqmvWOLeLiEvd6RYKow9NY866rNoqjqcbWQShwct6GXaEaaZU6bpW5s_3CI0azRnro3S3l9ebLWOdajtMFFm7ucB4-Sv_WMsyrt129zXxZZV626u_-lH23q2UcfdVyH8qVh_p9ePbWqElV2ju6u60u6X_aH-6Kvx6zQtFVByuqLxZRIYKJdD89XtePxJlqy8kJBeL1b7Yc0MFyec1kqeTDy45AfNkVkPNDJlwsvgACN_TXWP1nAMTKjPJ5gQMQ1x5r5x1w
+    type: string
+
+
+variables:
+  preRequest: ''
+  postResponse:
+  - isChecked: true
+    key: guestLinkURL
+    value: response.body.guestLinkURL
+    type: text
+    scope: Collection
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.authType
+  operator: isEqualTo
+  value: UNAUTHENTICATED
+  type: text

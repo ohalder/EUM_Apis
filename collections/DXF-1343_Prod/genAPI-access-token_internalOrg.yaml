@@ -1,0 +1,33 @@
+id: b5a5ff86-e076-4a27-a6a3-fae7757d144c
+method: POST
+url: '{{url_authservice_prod}}/v1/token'
+urlContent:
+  query: []
+
+
+bodyType: form-urlencoded
+body:
+  json: grant_type=client_credentials
+  form-urlencoded:
+  - isChecked: true
+    key: grant_type
+    value: client_credentials
+    type: text
+
+
+headers:
+- isChecked: true
+  key: Content-Type
+  value: application/x-www-form-urlencoded
+  type: text
+- isChecked: true
+  key: Accept
+  value: application/json
+  type: text
+
+
+auth:
+  authType: basic
+  basic:
+    password: CXpnma8ULOm2N5LHE0GKZH02rkugB2QdW7cwg1mqb6ETYi0o4CLPHfG-pYXeHsWB
+    username: 0oa16ieexbl9zQ1Ou2p8

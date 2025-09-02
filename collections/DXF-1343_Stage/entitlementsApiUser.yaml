@@ -1,0 +1,23 @@
+id: i9j0k1l2-m3n4-5678-9012-345678ijklmn
+method: GET
+url: https://api.cmh.platform-stage.evinternal.net/entitlements/v1/entitlements/56535/users/6a04733d-32ff-48cd-baf6-0965327e83c1
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+headers:
+- isChecked: true
+  key: a
+  value: ''
+  type: text
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJpWWZwaEp3SmNLa0RlRUVJWHpKbE1NLXNZOVNBZW56SEd5ZmwydVJMb1RnIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULml0YTNsTV9BajJjdlhCMGhlQk5XNHBNTlV6Znk1UUJEa0w3NFVNd1FMeTgub2FyM2hpMzZuMUk1WWpTSGkwaDciLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy5va3RhcHJldmlldy5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzU2Mzg0ODcwLCJleHAiOjE3NTYzODg0NzAsImNpZCI6IjBvYXFqd2t0amxwT3ZnbVkyMGg3IiwidWlkIjoiMDB1MTNubDBpMzRpOGdCdUEwaDgiLCJzY3AiOlsib2ZmbGluZV9hY2Nlc3MiLCJvcGVuaWQiXSwiYXV0aF90aW1lIjoxNzU2Mzg0ODY3LCJvcmdhbml6YXRpb25JZCI6IjU2NTM1Iiwic3ViIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20iLCJtYW5hZ2VfYWxsX2FjY291bnRzIjpmYWxzZSwidXNlcklkIjoib2lzaHkuaGFsZGVyQGVhZ2xldmlldy5jb20ifQ.jvNtE_SlgigFrgkZQVrqHhAlKZYbDobKyBWz6OTG6rMk784jBTtaitseA5Y3vnsnP0kpV_yc4s1Qfn_2enS7g2OJ4O97wAAYvIwC3XE_MD7lojT0WWhD9hk9iIvUpb4CG4Zg3wTwRgkziQKY7samFhkVwVYc22Nue9mm53RhVilkFgN1pXF7G1FRjWOzfqjNDDWPZlfgBx3lm55wvxG0h52XZ8cBv7Ja4brhEp_f3qkDJk7ljtZSMt9cxN26P1q9nFUCqd5B2A753_YUh908fwHHTbJFZgVxM69q_qB-KEVkwayjnxOSvWNJaE-yfVTFlP9FHt86SblkSa0zav5ikg
+    type: string

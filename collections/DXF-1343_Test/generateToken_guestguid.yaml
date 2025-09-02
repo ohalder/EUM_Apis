@@ -1,0 +1,16 @@
+id: 5db143b4-72cf-4b65-8bb8-53ae11e5fb9f
+method: POST
+url: '{{apibaseUrl_test}}/guest-user-service/v1/guest/token/d9daa429-fd30-4527-babc-0cf6ff924ce5'
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: ''
+    type: string

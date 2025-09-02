@@ -1,0 +1,45 @@
+{
+	"id": "6565ac70-a81e-4a82-b5bc-1656a5d86b4e",
+	"version": "1.0.0",
+	"description": "Resource Sharing with guest user",
+
+
+	"collectionVariables": [],
+
+
+	"docs": [
+		"## 📝 README  ",
+		"",
+		"This is a default **README** file. Please edit this file to include relevant details about your collection.  ",
+		"",
+		"### 📌 Instructions  ",
+		"",
+		"- Add **collection details**, **API documentation**, and **usage guidelines**.  ",
+		"- Toggle **edit mode** to modify this file.  ",
+		"- Use **Markdown syntax** for formatting (e.g., headings, lists, tables, and code blocks).  ",
+		"",
+		"### 📂 Collection Overview  ",
+		"",
+		"- **Name:** _Enter collection name_  ",
+		"- **Author:** _Your name or team name_  ",
+		"- **Description:** _Provide a brief description_  ",
+		"- **Version:** _Specify version if applicable_  ",
+		"- **Last Updated:** _YYYY-MM-DD_  ",
+		"",
+		"### 🚀 Getting Started  ",
+		"",
+		"1. **Setup:** _Include setup instructions (if any)._  ",
+		"2. **Usage:** _Explain how to use this collection._  ",
+		"3. **Examples:** _Provide example requests or responses._  ",
+		"",
+		"### 📖 Additional Information  ",
+		"",
+		"- **Contributors:** _List contributors or collaborators._  ",
+		"- **Support:** _Provide links for support, issues, or documentation._  ",
+		"",
+		"---",
+		"",
+		"_Happy testing & collaboration!_ 🎉",
+		""
+	]
+}

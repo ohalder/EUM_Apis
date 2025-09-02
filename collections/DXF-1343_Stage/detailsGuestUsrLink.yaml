@@ -1,0 +1,69 @@
+id: c3d4e5f6-g7h8-9012-3456-789012cdefgh
+method: GET
+url: '{{apibaseUrl_stage}}/guest-user-service/v1/guest/links/289dfc3c-336e-42e4-81e3-0ecaf0b7669f'
+urlContent:
+  query: []
+
+
+bodyType: noBody
+
+
+auth:
+  authType: bearer
+  bearer:
+  - key: token
+    value: eyJraWQiOiJpWWZwaEp3SmNLa0RlRUVJWHpKbE1NLXNZOVNBZW56SEd5ZmwydVJMb1RnIiwiYWxnIjoiUlMyNTYifQ.eyJ2ZXIiOjEsImp0aSI6IkFULkFmVkVEaTBnS05DdmNrLWxIbk81aVUzRHpwN0pvdWJybWNYX1hHaTJHeTQiLCJpc3MiOiJodHRwczovL2VhZ2xldmlldy5va3RhcHJldmlldy5jb20vb2F1dGgyL2RlZmF1bHQiLCJhdWQiOiJhcGk6Ly9kZWZhdWx0IiwiaWF0IjoxNzU2NzkxMDQxLCJleHAiOjE3NTY3OTQ2NDEsImNpZCI6IjBvYTJoNzZyaGNuYUdzdmVQMGg4Iiwic2NwIjpbImRlZmF1bHQiXSwib3JnYW5pemF0aW9uSWQiOiI1NjUzNSIsInN1YiI6IjBvYTJoNzZyaGNuYUdzdmVQMGg4IiwiYXBwQ29kZSI6Imd1cyIsInVzZXJJZCI6IjZhMDQ3MzNkLTMyZmYtNDhjZC1iYWY2LTA5NjUzMjdlODNjMSJ9.hqt6bQgxW-4OBZ7adoGznohEtSQ389cV3esZjZIqf87pRiUr4iM2_N5xKwPdQYW5HJCh-sZNXzQps4Fi0wA54FCSnOnrVq67e6en4f6MffADkR0ewpwZpsRDG5Z8C_MLjpAmuK9N4itjkOaXUhS5nTaqGuo2qI1oCb8tzTN447kakbxZHNBObP3SAYOxTrOOW96nZvx0VpivCF0BIpW445MiB-Dmr35foh_PWuspvUi7g4ZsTmGfyB6sVuI2U7RDswMy76IFO1H6xj5dl8oKkq1qoiTMTwBo0AIcQ9CikE3b0sljCK_Z5x91dciZekwultT9Z51JvYUC7gDJqdrgww
+    type: string
+
+
+validation:
+- isChecked: true
+  assertVar: response.body.resourceId
+  operator: isEqualTo
+  value: '45002483'
+  type: text
+- isChecked: true
+  assertVar: response.body.resourceType
+  operator: isEqualTo
+  value: Property-Workflow
+  type: text
+- isChecked: true
+  assertVar: response.body.resourceOrgId
+  operator: isEqualTo
+  value: '56535'
+  type: text
+- isChecked: true
+  assertVar: response.body.resourceLegacyOrgId
+  operator: isEqualTo
+  value: '409322'
+  type: text
+- isChecked: true
+  assertVar: response.body.appCode
+  operator: isEqualTo
+  value: property
+  type: text
+- isChecked: true
+  assertVar: response.body.resourcePath
+  operator: isEqualTo
+  value: https://apps.eagleview.com/property/45002483
+  type: text
+- isChecked: true
+  assertVar: response.body.shareType
+  operator: isEqualTo
+  value: OPEN
+  type: text
+- isChecked: true
+  assertVar: response.body.isExpired
+  operator: isEqualTo
+  value: false
+  type: text
+- isChecked: true
+  assertVar: response.body.authType
+  operator: isEqualTo
+  value: UNAUTHENTICATED
+  type: text
+- isChecked: true
+  assertVar: response.body.initiatorOrgId
+  operator: isEqualTo
+  value: '951985259'
+  type: text
